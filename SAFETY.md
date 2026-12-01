@@ -53,7 +53,8 @@ DROS VajraClaw Hacker Edition 定位為**本地獨立執行期治理網關 (Dete
 - **專利保護宣告**：
   > **專利聲明：** DROS 執行治理與安全技術已申請美國臨時專利保護（U.S. Patent Application No. 64/111,973，Patent Pending）。
 - **授權條款**：
-  - 個人版微核心代碼遵循 **AGPL-3.0** 授權。
+  - DROS VajraClaw Hacker Edition 的第一方內容依根目錄 `LICENSE`（DROS VajraClaw Hacker Edition License 2.1.0）所載條款授權，屬個人非商業用途免費之專有授權，非 OSI 核准的開源授權。第三方元件仍適用其各自的授權條款。
+  - 先前依其他授權條款（例如 AGPL-3.0）合法公開之 DROS 元件或版本，其既有授權權利不因本儲存庫現行授權而受影響。
   - 個人開發者、學生與安全研究人員享有永久免費個人授權；商業產品嵌入或企業級部署請聯繫商務授權 (`jimmychen@top-celestial.com.tw`)。
 
 ---
